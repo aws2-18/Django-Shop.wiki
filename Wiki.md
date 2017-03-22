@@ -44,13 +44,37 @@
   </tr>
   <tr>
    <td>user</td>
-   <td>ForeignKey</td>
-   <td>User,blank=True,null=True)
+   <td>ForeignKey(user)</td>
+   <td>Blank=True,null=True</td>
   </tr>
   <tr>
    <td>data</td>
    <td>DateField</td>
    <td>default=date.today()</td>
+  </tr>
+ </tbody>
+</table>
+
+<table>
+ <tbody>
+  <tr>
+   <th colspan="3">Detall</th>
+  </tr>
+  <tr>
+   <th>Nombre</th>
+   <th>Tipo de campo</th>
+  </tr>
+  <tr>
+   <td>producte</td>
+   <td>Foreignkey(Producte)</td>
+  </tr>
+  <tr>
+   <td>carrito</td>
+   <td>Foreignkey(Carrito)</td>
+  </tr>
+  <tr>
+   <td>quantitat</td>
+   <td>FloatField</td>
   </tr>
  </tbody>
 </table>
