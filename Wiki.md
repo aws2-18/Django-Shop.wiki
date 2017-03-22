@@ -6,12 +6,9 @@
    <th colspan="3">Producte</th>
   </tr>
   <tr>
-   <th colspan="3"> Información campos</th>
-  </tr>
-  <tr>
    <th>Nombre</th>
    <th>Tipo de campo</th>
-   <th>Description</th>
+   <th>Descripcion</th>
   </tr>
   <tr>
    <td>nom</td>
