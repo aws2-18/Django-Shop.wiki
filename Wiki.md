@@ -3,14 +3,14 @@
 <table>
  <tbody>
   <tr>
-   <th colspan="3">Request</th>
+   <th colspan="3">Producte</th>
   </tr>
   <tr>
-   <th colspan="3"> GET /api/distrito/{nombre}</th>
+   <th colspan="3"> Información campos</th>
   </tr>
   <tr>
-   <th>Param</th>
-   <th>Values</th>
+   <th>Nombre</th>
+   <th>Tipo</th>
    <th>Description</th>
   </tr>
   <tr>
