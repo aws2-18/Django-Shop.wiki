@@ -21,3 +21,36 @@
    <td>default=0.0</td>
  </tbody>
 </table>
+
+<table>
+ <tbody>
+  <tr>
+   <th colspan="3">Carrito</th>
+  </tr>
+  <tr>
+   <th>Nombre</th>
+   <th>Tipo de campo</th>
+   <th>Descripcion</th>
+  </tr>
+  <tr>
+   <td>nom</td>
+   <td>CharField</td>
+   <td>max_length=200,default=str(date.today())</td>
+  </tr>
+  <tr>
+   <td>obert</td>
+   <td>BooleanField</td>
+   <td>default=True</td>
+  </tr>
+  <tr>
+   <td>user</td>
+   <td>ForeignKey</td>
+   <td>User,blank=True,null=True)
+  </tr>
+  <tr>
+   <td>data</td>
+   <td>DateField</td>
+   <td>default=date.today()</td>
+  </tr>
+ </tbody>
+</table>
